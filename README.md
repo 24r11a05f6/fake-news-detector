@@ -1,6 +1,10 @@
 # 📰 Fake News Detector
 
-An AI-powered Fake News Detection web application built using **Python, Flask, and Machine Learning**. The application analyzes news articles and predicts whether they are **Fake** or **Real**.
+
+Fake News Detector is a Machine Learning web application that classifies news articles as **Fake** or **Real**. The application uses Natural Language Processing (NLP) techniques to preprocess text and a trained machine learning model to make predictions through a simple web interface.
+
+This project demonstrates the complete machine learning workflow, including data preprocessing, feature extraction, model training, and deployment using Flask.
+
 
 ## 🚀 Features
 
@@ -59,6 +63,28 @@ fake-news-detector/
    ```
    http://127.0.0.1:5000
    ```
+
+   ## 📖 How to Use
+
+1. Launch the application.
+2. Open the application in your web browser.
+3. Copy any news article or headline.
+4. Paste the news text into the input box.
+5. Click the **Predict** button.
+6. The model analyzes the text.
+7. The application displays whether the news is **Fake** or **Real**.
+
+---
+
+## 🔍 How It Works
+
+- The input text is cleaned and preprocessed.
+- Stop words and unnecessary symbols are removed.
+- The processed text is converted into numerical features using the TF-IDF Vectorizer.
+- The trained Machine Learning model predicts whether the news is fake or real.
+- The result is displayed instantly on the web page.
+
+---
 ## 👨‍💻 Author
 
 Shanmukha Sai
